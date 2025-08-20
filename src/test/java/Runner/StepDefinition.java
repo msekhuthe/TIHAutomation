@@ -131,9 +131,9 @@ public class StepDefinition extends Base {
         documentsPage.verifyTaxLetterPage("Tax letter");
         documentsPage.clickTaxLetterDropdown();
         documentsPage.clickTaxLetterOption();
-        documentsPage.clickCrBorderStartDateDropdown();
+        documentsPage.clickTaxLetterStartDateDropdown();
         documentsPage.selectTaxLetterStartDate(driver);
-        documentsPage.clickCrBorderEndDateDropdown();
+        documentsPage.clickTaxLetterEndDateDropdown();
         documentsPage.selectTaxLetterEndDate(driver);
         documentsPage.clickTaxLetterDoneButton();
         documentsPage.verifyTaxLetterConfirmationPage("Tax letter");

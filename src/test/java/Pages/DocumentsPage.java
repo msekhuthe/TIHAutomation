@@ -107,14 +107,14 @@ public class DocumentsPage {
     @FindBy(id = "FromDate")
     WebElement taxLetterStartDate_xpath;
 
-    @FindBy(xpath = "//span[contains(text(),'5')]")
+    @FindBy(xpath = "//span[contains(text(),'3')]")
     WebElement getTaxLetterStartDateOption_xpath;
 
     @FindBy(id = "ToDate")
     WebElement taxLetterEndDate_xpath;
 
 
-    @FindBy(xpath = "//span[contains(text(),'20')]")
+    @FindBy(xpath = "//span[contains(text(),'19')]")
     WebElement getTaxLetterEndDateOption_xpath;
 
     @FindBy(id = "NextBtn-question-steps")
@@ -316,7 +316,9 @@ public class DocumentsPage {
                 overlayElem.click();
                 wait.until(ExpectedConditions.invisibilityOf(overlayElem));
             }
-        } catch (Exception ignored) { }
+        } catch (Exception ignored) {
+
+        }
 
         // 6) Final fallback: JavaScript click (bypasses Selenium's visibility checks)
         try {
@@ -416,7 +418,7 @@ public class DocumentsPage {
         new WebDriverWait(driver, Duration.ofSeconds(10))
                 .until(visibilityOf(taxLetterConfirmationPage_xpath));
         actualText = taxLetterConfirmationPage_xpath.getText();
-        Assert.assertEquals(actualText, "Cross border letter");
+        Assert.assertEquals(actualText, "Tax letter");
 
     }
 
